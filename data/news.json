@@ -1,135 +1,135 @@
 [
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/biznis/after-hour/polovni-automobili-do-2500-evra-pogodni-za-zimu/t8jvcrq",
+        "url": "https://www.blic.rs/vesti/hronika/sud-ukinuo-kucni-pritvor-dragani-sotirovski-sledi-odbrana-sa-slobode/vn8s284",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Top 4 polovnjaka za vožnju po snegu i ledu za 2.500 evra: Nemci ih posebno preporučuju, samo pazite na jednu zamku. Za vožnju po snegu i ledu mnogi vozači žele automobil sa pogonom na sva četiri točka, ali kupovina sa budžetom od 2.500 evra postaje potraga za retkim, dobro očuvanim primercima.",
-        "zhSummary": "Top 4 polovnjaka za vožnju po snegu i ledu za 2.500 evra: Nemci ih posebno preporučuju, samo pazite na jednu zamku. Za vožnju po snegu i ledu mnogi vozači žele automobil sa pogonom na sva četiri točka, ali kupovina sa budžetom od 2.500 evra postaje potraga za retkim, dobro očuvanim primercima.",
-        "sentiment": "Negative",
-        "category": "Energy",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Top 4 polovnjaka za vožnju po snegu i ledu za 2.500 evra: Nemci ih posebno prepo...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+        "original": "Ukinut kućni pritvor Dragani Sotirovski! Bivša gradonačelnica Niša se brani sa slobode posle 22 meseca: Evo šta se dešava u nastavku suđenja za milionsku štetu (Foto). Viši sud u Nišu ukinuo je meru zabrane napuštanja stana bivšoj gradonačelnici Niša Dragani Sotirovski, kojoj se sudi pod optužbom da je zloupotrebila službeni položaj. Ovo je za \"Blic\" potvrdio Nemanja Govedarica, jedan od četvoro branilaca bivše gradonačelnice Niša.",
+        "zhSummary": "Ukinut kućni pritvor Dragani Sotirovski! Bivša gradonačelnica Niša se brani sa slobode posle 22 meseca: Evo šta se dešava u nastavku suđenja za milionsku štetu (Foto). Viši sud u Nišu ukinuo je meru zabrane napuštanja stana bivšoj gradonačelnici Niša Dragani Sotirovski, kojoj se sudi pod optužbom da je zloupotrebila službeni položaj. Ovo je za \"Blic\" potvrdio Nemanja Govedarica, jedan od četvoro branilaca bivše gradonačelnice Niša.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Ukinut kućni pritvor Dragani Sotirovski! Bivša gradonačelnica Niša se brani sa s...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
     },
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/drustvo/voda-progutala-ulice-mostara-saobracaj-u-kolapsu-policija-zatvorila-vazan-prilaz/xjsct00",
+        "url": "https://www.blic.rs/vesti/svet/trampov-zet-postavio-ultimatum-evropi-lideri-zapanjeni-morate-da-postignete-dogovor/zcp3hgm",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Nevreme potopilo Mostar! Voda nosi sve pred sobom, saobraćaj blokiran, intervenišu vatrogasci (VIDEO). Obilne padavine koje su zahvatile Hercegovinu izazvale su danas poplave na više lokacija u Mostaru, a zbog velike količine vode ispod železničkog nadvožnjaka u naselju Zalik policija je zatvorila skretanje sa magistralnog puta M-17 prema gradu.",
-        "zhSummary": "Nevreme potopilo Mostar! Voda nosi sve pred sobom, saobraćaj blokiran, intervenišu vatrogasci (VIDEO). Obilne padavine koje su zahvatile Hercegovinu izazvale su danas poplave na više lokacija u Mostaru, a zbog velike količine vode ispod železničkog nadvožnjaka u naselju Zalik policija je zatvorila skretanje sa magistralnog puta M-17 prema gradu.",
+        "original": "TRAMPOV ZET POSTAVIO ULTIMATUM EVROPI! \"Morate to da uradite\": Kušnerov uslov zapanjio evropske lidere, evo šta traži od saveznika. Zet američkog predsednika i izaslanik u pregovorima o okončanju rata u Ukrajini, Džared Kušner, poručio je evropskim zemljama da moraju da postignu dogovor sa Rusijom o novom bezbednosnom okviru za Evropu ukoliko žele da Vašington razmotri pružanje bezbednosnih garancija Kijevu nakon završetka rata, objavio je briselski \"Politiko\".",
+        "zhSummary": "TRAMPOV ZET POSTAVIO ULTIMATUM EVROPI! \"Morate to da uradite\": Kušnerov uslov zapanjio evropske lidere, evo šta traži od saveznika. Zet američkog predsednika i izaslanik u pregovorima o okončanju rata u Ukrajini, Džared Kušner, poručio je evropskim zemljama da moraju da postignu dogovor sa Rusijom o novom bezbednosnom okviru za Evropu ukoliko žele da Vašington razmotri pružanje bezbednosnih garancija Kijevu nakon završetka rata, objavio je briselski \"Politiko\".",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'TRAMPOV ZET POSTAVIO ULTIMATUM EVROPI! \"Morate to da uradite\": Kušnerov uslov za...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/vesti/politika/pokret-kreni-promeni-pozvao-na-nove-beogradske-izbore-nakon-hapsenja-sapica/z5g7dn9",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Pokret Kreni-Promeni traži nove izbore u Beogradu nakon hapšenja Šapića: \"Ne sme da se desi da gradonačelnik vodi grad iz zatvora\". Iz pokreta Kreni-promeni ocenili su za \"Blic\" da su novi beogradski izbori jedino političko rešenje za izlazak iz, kako navode, brojnih afera koje prate funkcionere Grada Beograda, posebno gradonačelnika Aleksandra Šapića, koji je danas uhapšen.",
+        "zhSummary": "Pokret Kreni-Promeni traži nove izbore u Beogradu nakon hapšenja Šapića: \"Ne sme da se desi da gradonačelnik vodi grad iz zatvora\". Iz pokreta Kreni-promeni ocenili su za \"Blic\" da su novi beogradski izbori jedino političko rešenje za izlazak iz, kako navode, brojnih afera koje prate funkcionere Grada Beograda, posebno gradonačelnika Aleksandra Šapića, koji je danas uhapšen.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Pokret Kreni-Promeni traži nove izbore u Beogradu nakon hapšenja Šapića: \"Ne sme...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/vesti/beograd/veliki-pozar-na-novom-beogradu-gori-restoran-staro-ognjiste/s745fm9",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Veliki požar na Novom Beogradu! Gori restoran \"Staro ognjište\" (foto, video). Na Novom Beorgadu na raksrsnici ulica Jurija Gagarina i Dr Ivana Ribara oko 12.20 časova došlo je do požara na nekadašnjem restoranu \"Staro ognjište\", nezvanično saznaje \"Blic\".",
+        "zhSummary": "Veliki požar na Novom Beogradu! Gori restoran \"Staro ognjište\" (foto, video). Na Novom Beorgadu na raksrsnici ulica Jurija Gagarina i Dr Ivana Ribara oko 12.20 časova došlo je do požara na nekadašnjem restoranu \"Staro ognjište\", nezvanično saznaje \"Blic\".",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Veliki požar na Novom Beogradu! Gori restoran \"Staro ognjište\" (foto, video). Na...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/zabava/kuhinja-olivere-balasevic-velicine-prosecne-garsonjere/q9qds5d",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "(FOTO) KUHINJA VELIČINE PROSEČNE GARSONJERE Olivera Balašević pokazala kulinarsko carstvo: Jedan kutak izazvao polemiku domaćica na mrežama. Jedna od najlepših kuća u Novom Sadu, koja se nalazi iza visokih zidina, odvojena od radoznalih pogleda, definitivno je kuća porodice Balašević, koja godinama čuva najlepše uspomene.",
+        "zhSummary": "(FOTO) KUHINJA VELIČINE PROSEČNE GARSONJERE Olivera Balašević pokazala kulinarsko carstvo: Jedan kutak izazvao polemiku domaćica na mrežama. Jedna od najlepših kuća u Novom Sadu, koja se nalazi iza visokih zidina, odvojena od radoznalih pogleda, definitivno je kuća porodice Balašević, koja godinama čuva najlepše uspomene.",
         "sentiment": "Neutral",
         "category": "Energy",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Nevreme potopilo Mostar! Voda nosi sve pred sobom, saobraćaj blokiran, interveni...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> '(FOTO) KUHINJA VELIČINE PROSEČNE GARSONJERE Olivera Balašević pokazala kulinarsk...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
     },
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/biznis/after-hour/ko-je-bio-najveca-skrtica-medju-milijarderima/bfpxn79",
+        "url": "https://www.blic.rs/vesti/hronika/oglasilo-se-o-tuzilastvo-hapsenju-sapica-krio-vilu-u-trstu-na-racunu-prijavio-nula/f1prfkf",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Ovo je najveća škrtica među milijarderima: Ono što je uradio kada su mu oteli unuka je nezamislivo. Džin Pol Geti (Jean Paul Getty) važio je za jednog od najbogatijih ljudi svog vremena, ali je istovremeno ostao upamćen kao jedan od najvećih škrtica u modernoj istoriji.",
-        "zhSummary": "Ovo je najveća škrtica među milijarderima: Ono što je uradio kada su mu oteli unuka je nezamislivo. Džin Pol Geti (Jean Paul Getty) važio je za jednog od najbogatijih ljudi svog vremena, ali je istovremeno ostao upamćen kao jedan od najvećih škrtica u modernoj istoriji.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Ovo je najveća škrtica među milijarderima: Ono što je uradio kada su mu oteli un...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/politika/evropska-komisija-pozvala-hrvatsku-i-crnu-goru-da-rese-spor-oko-granice-na-prevlaci/4qges4d",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Brisel se oglasio zbog spora Hrvatske i Crne Gore oko Prevlake: Evropska komisija pozvala dve zemlje da pronađu zajedničko rešenje. Evropska komisija pozvala je večeras Hrvatsku i Crnu Goru da kroz konstruktivan dijalog pronađu obostrano prihvatljivo rešenje za spor oko granice na Prevlaci, koji predstavlja jednu od prepreka za završetak pristupnih pregovora Podgorice sa Evropskom unijom.",
-        "zhSummary": "Brisel se oglasio zbog spora Hrvatske i Crne Gore oko Prevlake: Evropska komisija pozvala dve zemlje da pronađu zajedničko rešenje. Evropska komisija pozvala je večeras Hrvatsku i Crnu Goru da kroz konstruktivan dijalog pronađu obostrano prihvatljivo rešenje za spor oko granice na Prevlaci, koji predstavlja jednu od prepreka za završetak pristupnih pregovora Podgorice sa Evropskom unijom.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Brisel se oglasio zbog spora Hrvatske i Crne Gore oko Prevlake: Evropska komisij...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/print/naslovna-strana-za-2212/45nhtdt",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Naslovna strana za 22.12.. Naslovna strana za 22.12.",
-        "zhSummary": "Naslovna strana za 22.12.. Naslovna strana za 22.12.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Naslovna strana za 22.12.. Naslovna strana za 22.12....'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/biznis/moj-novcanik/paradoks-bravara-zasto-iskusni-strucnjaci-zaradjuju-manje-zbog-efikasnosti/gcqmlry",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Paradoks bravara: Zašto stručnjaci ponekad zarađuju manje upravo zato što su dobri u svom poslu. Zamislite da pozovete bravara jer ne možete da otvorite vrata. Nekome ko tek počinje u tom poslu možda će biti potrebno sat vremena da reši problem. Iskusniji majstor isti posao završi za 15 minuta. Obojica naplate 75 evra, ali postoji velika razlika u tome kako će klijent doživeti njihov rad.",
-        "zhSummary": "Paradoks bravara: Zašto stručnjaci ponekad zarađuju manje upravo zato što su dobri u svom poslu. Zamislite da pozovete bravara jer ne možete da otvorite vrata. Nekome ko tek počinje u tom poslu možda će biti potrebno sat vremena da reši problem. Iskusniji majstor isti posao završi za 15 minuta. Obojica naplate 75 evra, ali postoji velika razlika u tome kako će klijent doživeti njihov rad.",
+        "original": "KRIO VILU U TRSTU, NA RAČUNU PRIJAVIO - NULA DINARA?! Oglasilo se tužilaštvo o hapšenju Aleksandra Šapića: Sumnja se da je imao milione i neprijavljene nekretnine. Po nalogu javnog tužioca Trećeg osnovnog javnog tužilaštva u Beogradu, policijski službenici Policijske stanice Novi Beograd odredili su zadržavanje Aleksandru Šapiću do 48 sati zbog sumnje da je izvršio krivično delo neprijavljivanje imovine i prihoda ili davanje lažnih podataka o imovini i prihodima, iz člana 101 Zakona o sprečavanju korupcije.",
+        "zhSummary": "KRIO VILU U TRSTU, NA RAČUNU PRIJAVIO - NULA DINARA?! Oglasilo se tužilaštvo o hapšenju Aleksandra Šapića: Sumnja se da je imao milione i neprijavljene nekretnine. Po nalogu javnog tužioca Trećeg osnovnog javnog tužilaštva u Beogradu, policijski službenici Policijske stanice Novi Beograd odredili su zadržavanje Aleksandru Šapiću do 48 sati zbog sumnje da je izvršio krivično delo neprijavljivanje imovine i prihoda ili davanje lažnih podataka o imovini i prihodima, iz člana 101 Zakona o sprečavanju korupcije.",
         "sentiment": "Negative",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Paradoks bravara: Zašto stručnjaci ponekad zarađuju manje upravo zato što su dob...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+        "category": "Finance",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'KRIO VILU U TRSTU, NA RAČUNU PRIJAVIO - NULA DINARA?! Oglasilo se tužilaštvo o h...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
     },
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/svet/netanjahu-optuzio-novog-premijera-da-je-zaustavio-napad-na-iran/e3hgf99",
+        "url": "https://www.blic.rs/slobodno-vreme/srbin-pozvao-prijatelja-na-slavu-zbog-onoga-sto-je-usledilo-zauvek-prekinuli-kontakt/95qd03h",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "\"To je istorijska greška!\" Netanjahu optužio novog premijera da je zaustavio napad na Iran: \"Izgubili smo optimalan trenutak\". Bivši izraelski premijer Benjamin Netanjahu optužio je danas aktuelnog premijera Gadija Ajzenkota i ministra odbrane Avigdora Libermana da su odmah po stupanju na dužnost obustavili pripreme za veliki vojni napad na Iran, koji je on pripremao od oktobra, upozorivši da bi takva odluka mogla da ima ozbiljne posledice po bezbednost Izraela.",
-        "zhSummary": "\"To je istorijska greška!\" Netanjahu optužio novog premijera da je zaustavio napad na Iran: \"Izgubili smo optimalan trenutak\". Bivši izraelski premijer Benjamin Netanjahu optužio je danas aktuelnog premijera Gadija Ajzenkota i ministra odbrane Avigdora Libermana da su odmah po stupanju na dužnost obustavili pripreme za veliki vojni napad na Iran, koji je on pripremao od oktobra, upozorivši da bi takva odluka mogla da ima ozbiljne posledice po bezbednost Izraela.",
+        "original": "Srbin pozvao prijatelja na slavu, a on napravio neviđeni skandal! Sutradan prekinuo svaki kontakt s njim: \"I dan-danas ga je sramota šta je uradio\". Slava je jedan od najvažnijih običaja u srpskoj tradiciji, a okupljanje porodice, prijatelja i rodbine oko slavske trpeze često prati dobro raspoloženje i brojne anegdote. Ipak, nisu sva slavlja za pamćenje po lepim trenucima. Ponekad jedan gost uspe da napravi takav skandal da mu domaćini više nikada ne otvore vrata.",
+        "zhSummary": "Srbin pozvao prijatelja na slavu, a on napravio neviđeni skandal! Sutradan prekinuo svaki kontakt s njim: \"I dan-danas ga je sramota šta je uradio\". Slava je jedan od najvažnijih običaja u srpskoj tradiciji, a okupljanje porodice, prijatelja i rodbine oko slavske trpeze često prati dobro raspoloženje i brojne anegdote. Ipak, nisu sva slavlja za pamćenje po lepim trenucima. Ponekad jedan gost uspe da napravi takav skandal da mu domaćini više nikada ne otvore vrata.",
         "sentiment": "Negative",
         "category": "Energy",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> '\"To je istorijska greška!\" Netanjahu optužio novog premijera da je zaustavio nap...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Srbin pozvao prijatelja na slavu, a on napravio neviđeni skandal! Sutradan preki...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
     },
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/kultura/preminuo-ricard-portnov-advokat-iz-porodice-sopranosumnja-se-da-je-izvrsio/h9684nm",
+        "url": "https://www.blic.rs/biznis/tech/deda-mraz-koji-vec-zna-zelju-a-cuva-caroliju-kako-je-nastao-ai-halo-deda/en20nww",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Preminuo omiljeni glumac iz serije \"Sopranovi\": Sumnja se da je izvršio samoubistvo u 79. godini. Američki glumac Ričard Portnov (Richard Portnow), poznat po ulozi advokata Harolda Melvoina u kultnoj seriji „Porodica Soprano“ (The Sopranos), preminuo je u 79. godini.",
-        "zhSummary": "Preminuo omiljeni glumac iz serije \"Sopranovi\": Sumnja se da je izvršio samoubistvo u 79. godini. Američki glumac Ričard Portnov (Richard Portnow), poznat po ulozi advokata Harolda Melvoina u kultnoj seriji „Porodica Soprano“ (The Sopranos), preminuo je u 79. godini.",
+        "original": "Mirko je napravio iznenađenje za svoje dete, a za desetak dana njegov AI Deda Mraz obavio je više od 300 poziva: \"Već zna želju, a čuva čaroliju i besplatan je\". Ideja je počela kao malo novogodišnje iznenađenje za jedno dete, a za desetak dana pretvorila se u aplikaciju koja je bez ikakve reklame odgovorila na više od 300 video-poziva. Reč je o projektu \"Halo Deda\" (halodeda.rs), iza kojeg stoji Mirko Radeka, preduzetnik koji se kroz projekte Mileva i mirkoradeka.com bavi automatizacijama i glasovnim AI agentima.",
+        "zhSummary": "Mirko je napravio iznenađenje za svoje dete, a za desetak dana njegov AI Deda Mraz obavio je više od 300 poziva: \"Već zna želju, a čuva čaroliju i besplatan je\". Ideja je počela kao malo novogodišnje iznenađenje za jedno dete, a za desetak dana pretvorila se u aplikaciju koja je bez ikakve reklame odgovorila na više od 300 video-poziva. Reč je o projektu \"Halo Deda\" (halodeda.rs), iza kojeg stoji Mirko Radeka, preduzetnik koji se kroz projekte Mileva i mirkoradeka.com bavi automatizacijama i glasovnim AI agentima.",
+        "sentiment": "Neutral",
+        "category": "Tech",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Mirko je napravio iznenađenje za svoje dete, a za desetak dana njegov AI Deda Mr...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/kultura/nova-netflix-drama-po-istinitoj-prici-majka-i-sin-razdvojeni-decenijama-slucajan/rbmpjqv",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "\"Give Me Some Sugah\" osvaja Netfliks: Priča koja dokazuje da život ponekad piše najneverovatnije filmske scenarije. Šta se dogodi kada žena odluči da konačno ostvari svoj životni san, a onda joj sudbina u pekaru pošalje gosta koji će zauvek promeniti njen život? Upravo takvu, gotovo neverovatnu priču donosi „Give Me Some Sugah“, emotivna drama na Netfliksu, inspirisana istinitim događajima, sa Taraji P. Henson u glavnoj ulozi.",
+        "zhSummary": "\"Give Me Some Sugah\" osvaja Netfliks: Priča koja dokazuje da život ponekad piše najneverovatnije filmske scenarije. Šta se dogodi kada žena odluči da konačno ostvari svoj životni san, a onda joj sudbina u pekaru pošalje gosta koji će zauvek promeniti njen život? Upravo takvu, gotovo neverovatnu priču donosi „Give Me Some Sugah“, emotivna drama na Netfliksu, inspirisana istinitim događajima, sa Taraji P. Henson u glavnoj ulozi.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> '\"Give Me Some Sugah\" osvaja Netfliks: Priča koja dokazuje da život ponekad piše ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/vesti/politika/vladan-petrov-cupic-duzan-da-obavlja-obe-funkcije-i-posle-27-decembra/3l2plr3",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "\"Država ne sme da stane\": Predsednik Ustavnog suda  poručio da je Čupić dužan da obavlja obe funkcije i posle 27. decembra. Predsednik Ustavnog suda i profesor Pravnog fakulteta Vladan Petrov naveo je u ekspertskom mišljenju o primeni odredaba člana 120. stav 2. Ustava i člana 17. stav 1. Zakona o predsedniku Republike da je predsednik Skupštine i v.d. predsednika Republike Aleksandar Čupić dužan da obavlja obe funkcije i posle 27. decembra, kada ističe rok od tri meseca u kojem predsednik Skupštine može da zamenjuje predsednika Republike.",
+        "zhSummary": "\"Država ne sme da stane\": Predsednik Ustavnog suda  poručio da je Čupić dužan da obavlja obe funkcije i posle 27. decembra. Predsednik Ustavnog suda i profesor Pravnog fakulteta Vladan Petrov naveo je u ekspertskom mišljenju o primeni odredaba člana 120. stav 2. Ustava i člana 17. stav 1. Zakona o predsedniku Republike da je predsednik Skupštine i v.d. predsednika Republike Aleksandar Čupić dužan da obavlja obe funkcije i posle 27. decembra, kada ističe rok od tri meseca u kojem predsednik Skupštine može da zamenjuje predsednika Republike.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> '\"Država ne sme da stane\": Predsednik Ustavnog suda  poručio da je Čupić dužan da...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/zabava/boze-gde-si-boze-s-kim-si-mozda-s-drugim-aleks-korac-se-snima-uz-colinu-pesmu/bx1wxlv",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "(VIDEO) \"Bože gde si, bože s kim si? Možda s drugim\" Aleks Korać se snima uz Čolinu pesmu, osmeh ne skida. Transrodna starleta Aleks Korać, koja je u centar pažnje javnosti dospela nakon što ju je bivši fudbaler Vujadin Savić prijavio za ucenu, po izlasku iz zatvora u kom je provela 14 meseci, ne prestaje da intrigira javnost.",
+        "zhSummary": "(VIDEO) \"Bože gde si, bože s kim si? Možda s drugim\" Aleks Korać se snima uz Čolinu pesmu, osmeh ne skida. Transrodna starleta Aleks Korać, koja je u centar pažnje javnosti dospela nakon što ju je bivši fudbaler Vujadin Savić prijavio za ucenu, po izlasku iz zatvora u kom je provela 14 meseci, ne prestaje da intrigira javnost.",
         "sentiment": "Negative",
         "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Preminuo omiljeni glumac iz serije \"Sopranovi\": Sumnja se da je izvršio samoubis...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> '(VIDEO) \"Bože gde si, bože s kim si? Možda s drugim\" Aleks Korać se snima uz Čol...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
     },
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/biznis/vesti/novogodisnji-paketici-za-decu-zaposlenih/4gxf027",
+        "url": "https://www.blic.rs/biznis/vesti/vlada-srbije-preusmerila-novac-sa-tunela-od-karadjordjeve-na-socijalna-davanja/jj2nrp9",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Koliko para sme da vredi paketić za decu zaposlenih? Jedan propust oko novogodišnjih poklona firme skupo košta. Novogodišnji i božićni pokloni za decu zaposlenih predstavljaju jednu od pogodnosti koju poslodavci tradicionalno obezbeđuju na kraju godine.",
-        "zhSummary": "Koliko para sme da vredi paketić za decu zaposlenih? Jedan propust oko novogodišnjih poklona firme skupo košta. Novogodišnji i božićni pokloni za decu zaposlenih predstavljaju jednu od pogodnosti koju poslodavci tradicionalno obezbeđuju na kraju godine.",
+        "original": "Vlada Srbije preusmerila 1,23 milijarde dinara od tunela kod Karađorđeve za socijalna davanja i stečajne radnike. Vlada Srbije donela je rešenje o upotrebi sredstava tekuće budžetske rezerve, kojim se 1,23 milijarde dinara koje su prvobitno bile namenjene za projekat izgradnje tunelske veze od Karađorđeve ulice do Dunavske padine, preusmerene su za potrebe Ministarstva za rad, zapošljavanje, boračka i socijalna pitanja, navedeno je u dokumentu objavljenom u Službenom glasniku.",
+        "zhSummary": "Vlada Srbije preusmerila 1,23 milijarde dinara od tunela kod Karađorđeve za socijalna davanja i stečajne radnike. Vlada Srbije donela je rešenje o upotrebi sredstava tekuće budžetske rezerve, kojim se 1,23 milijarde dinara koje su prvobitno bile namenjene za projekat izgradnje tunelske veze od Karađorđeve ulice do Dunavske padine, preusmerene su za potrebe Ministarstva za rad, zapošljavanje, boračka i socijalna pitanja, navedeno je u dokumentu objavljenom u Službenom glasniku.",
         "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Koliko para sme da vredi paketić za decu zaposlenih? Jedan propust oko novogodiš...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/politika/iskljucena-dvojica-studenata-iz-plenuma-pravnog-fakulteta-zbog-ugrozavanja-slobode/vtczycn",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Vanredna odluka Plenuma Pravnog fakulteta: Isključena dvojica studenata zbog opstrukcije i \"ugrožavanja slobode odlučivanja\". Plenum studenata Pravnog fakulteta Univerziteta u Beogradu je danas doneo odluku o isključenju studenata A. Ž. i L. M. iz rada Plenuma, a samim tim i iz Studentskog pokreta, saopštili su na svom Instagram nalogu.",
-        "zhSummary": "Vanredna odluka Plenuma Pravnog fakulteta: Isključena dvojica studenata zbog opstrukcije i \"ugrožavanja slobode odlučivanja\". Plenum studenata Pravnog fakulteta Univerziteta u Beogradu je danas doneo odluku o isključenju studenata A. Ž. i L. M. iz rada Plenuma, a samim tim i iz Studentskog pokreta, saopštili su na svom Instagram nalogu.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Vanredna odluka Plenuma Pravnog fakulteta: Isključena dvojica studenata zbog ops...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/kultura/vlatko-stefanovski-priredio-emotivno-vece-beogradu-rastanak-uz-uspavanku-za-radmilu-m/95zp44z",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Vlatko Stefanovski priredio emotivno veče u Beogradu: Rastanak uz \"Uspavanku za Radmilu M\". Gitarista Vlatko Stefanovski održao je večeras koncert \"Akustična noć\" u Sava centru, gde je u akustičarskim aranžmanima i sa nekoliko gostujućih muzičara priredio emotivno putovanje kroz višedecenijsku karijeru.",
-        "zhSummary": "Vlatko Stefanovski priredio emotivno veče u Beogradu: Rastanak uz \"Uspavanku za Radmilu M\". Gitarista Vlatko Stefanovski održao je večeras koncert \"Akustična noć\" u Sava centru, gde je u akustičarskim aranžmanima i sa nekoliko gostujućih muzičara priredio emotivno putovanje kroz višedecenijsku karijeru.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Vlatko Stefanovski priredio emotivno veče u Beogradu: Rastanak uz \"Uspavanku za ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/zabava/majka-sanje-grujic-se-hitno-oglasila-sve-pretnje-sam-sacuvala/846e9fg",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "\"MOJE DETE NIJE SAMO, SVE PRETNJE SAM SAČUVALA!\" Majka Sanje Grujić se hitno oglasila i žestoko obratila Marku Stefanoviću: \"Bila ti je dobar sponzor\". Danijela, majka aktuelne učesnice rijalitija \"Elita 10\" Sanje Grujić, oglasila se i uputila oštru poruku bivšem partneru svoje ćerke, Marku Stefanoviću. Ona je iznela niz teških optužbi na njegov račun, tvrdeći da je Sanju manipulisao i maltretirao, te poručila da je sve navodne pretnje sačuvala i da će ih prijaviti nadležnima.",
-        "zhSummary": "\"MOJE DETE NIJE SAMO, SVE PRETNJE SAM SAČUVALA!\" Majka Sanje Grujić se hitno oglasila i žestoko obratila Marku Stefanoviću: \"Bila ti je dobar sponzor\". Danijela, majka aktuelne učesnice rijalitija \"Elita 10\" Sanje Grujić, oglasila se i uputila oštru poruku bivšem partneru svoje ćerke, Marku Stefanoviću. Ona je iznela niz teških optužbi na njegov račun, tvrdeći da je Sanju manipulisao i maltretirao, te poručila da je sve navodne pretnje sačuvala i da će ih prijaviti nadležnima.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> '\"MOJE DETE NIJE SAMO, SVE PRETNJE SAM SAČUVALA!\" Majka Sanje Grujić se hitno ogl...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+        "category": "Energy",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Vlada Srbije preusmerila 1,23 milijarde dinara od tunela kod Karađorđeve za soci...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
     },
     {
         "source": "Blic Tech",
@@ -265,6 +265,94 @@
     },
     {
         "source": "B92 Economy",
+        "url": "https://www.b92.net/biz/svet/vesti/295637/sad-omogucile-koriscenje-italijanskih-naziva-sireva-italija-trazi-reakciju-eu/vest",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Italija besna na SAD: Traže od EU da preduzmu hitne mere. Novi zakon o poljoprivrednoj politici koji je usvojio američki Kongres mogao bi da ugrozi evropske proizvode sa zaštićenim geografskim poreklom i žigom.",
+        "zhSummary": "Italija besna na SAD: Traže od EU da preduzmu hitne mere. Novi zakon o poljoprivrednoj politici koji je usvojio američki Kongres mogao bi da ugrozi evropske proizvode sa zaštićenim geografskim poreklom i žigom.",
+        "sentiment": "Negative",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Italija besna na SAD: Traže od EU da preduzmu hitne mere. Novi zakon o poljopriv...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+    },
+    {
+        "source": "B92 Economy",
+        "url": "https://www.b92.net/biz/moj-kvadrat/aktuelno/295687/sve-skuplji-stanovi-u-crnoj-gori-ima-li-razlike-izmedju-starogradnje-i-novogradnje/vest",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Novogradnja sve skuplja, ali da li vredi toliko?. Građevinski materijali su napredovali, tehnički standardi postali stroži, a cene nekretnina dostigle istorijske nivoe.",
+        "zhSummary": "Novogradnja sve skuplja, ali da li vredi toliko?. Građevinski materijali su napredovali, tehnički standardi postali stroži, a cene nekretnina dostigle istorijske nivoe.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Novogradnja sve skuplja, ali da li vredi toliko?. Građevinski materijali su napr...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "B92 Economy",
+        "url": "https://www.b92.net/biz/svet/vesti/295663/americko-vojno-prisustvo-grenlandu-donosi-ekonomski-rast/vest",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Američko vojno prisustvo Grenlandu donosi ekonomski rast. Grenland nastoji da rastuće vojno prisustvo Sjedinjenih Država i Danske pretvori u novi stub svoje ekonomije, koja se trenutno oslanja na ribarstvo i finansijsku pomoć Danske.",
+        "zhSummary": "Američko vojno prisustvo Grenlandu donosi ekonomski rast. Grenland nastoji da rastuće vojno prisustvo Sjedinjenih Država i Danske pretvori u novi stub svoje ekonomije, koja se trenutno oslanja na ribarstvo i finansijsku pomoć Danske.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Američko vojno prisustvo Grenlandu donosi ekonomski rast. Grenland nastoji da ra...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "B92 Economy",
+        "url": "https://www.b92.net/biz/srbija/vesti/295431/srbija-u-2027-ulazi-bez-budzeta-evo-sta-ceka-nasu-privredu/vest",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Srbija u 2027. ulazi bez budžeta: Evo šta čeka našu privredu. Srbija će od 1. januara preći na režim privremenog finanasiranja jer budžet za narednu godinu nije usvojen do 20. decembra, a ekonomisti navode da će redovne obaveze države biti ispoštovane.",
+        "zhSummary": "Srbija u 2027. ulazi bez budžeta: Evo šta čeka našu privredu. Srbija će od 1. januara preći na režim privremenog finanasiranja jer budžet za narednu godinu nije usvojen do 20. decembra, a ekonomisti navode da će redovne obaveze države biti ispoštovane.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Srbija u 2027. ulazi bez budžeta: Evo šta čeka našu privredu. Srbija će od 1. ja...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "B92 Economy",
+        "url": "https://www.b92.net/biz/svet/vesti/295625/na-trampove-racune-uplacene-milijarde-dolara-to-je-za-decu/vest",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Na &quot;Trampove račune&quot; uplaćene milijarde dolara: &quot;To je za decu&quot;. Ilon Mask i njegova kompanija \"Spejs eks\" počeli su danas da uplaćuju akcije u vrednosti od oko 2,8 milijardi dolara na investicione račune 9,2 miliona dece u SAD.",
+        "zhSummary": "Na &quot;Trampove račune&quot; uplaćene milijarde dolara: &quot;To je za decu&quot;. Ilon Mask i njegova kompanija \"Spejs eks\" počeli su danas da uplaćuju akcije u vrednosti od oko 2,8 milijardi dolara na investicione račune 9,2 miliona dece u SAD.",
+        "sentiment": "Negative",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Na &quot;Trampove račune&quot; uplaćene milijarde dolara: &quot;To je za decu&qu...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+    },
+    {
+        "source": "B92 Economy",
+        "url": "https://www.b92.net/biz/svet/vesti/295635/posledice-preuzimanja-generalna-direktorka-banke-podnosi-ostavku/vest",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Posledice preuzimanja: Generalna direktorka banke podnosi ostavku. Komercbanka (Commerzbank) saopštila je da su njena generalna direktorka Betina Orlop i još tri člana upravnog odbora ponudili ostavke u jeku pokušaja preuzimanja banke od strane italijanske Unikredit grupe.",
+        "zhSummary": "Posledice preuzimanja: Generalna direktorka banke podnosi ostavku. Komercbanka (Commerzbank) saopštila je da su njena generalna direktorka Betina Orlop i još tri člana upravnog odbora ponudili ostavke u jeku pokušaja preuzimanja banke od strane italijanske Unikredit grupe.",
+        "sentiment": "Neutral",
+        "category": "Tech",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Posledice preuzimanja: Generalna direktorka banke podnosi ostavku. Komercbanka (...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "B92 Economy",
+        "url": "https://www.b92.net/biz/region/vesti/295409/nuklearka-krsko-produzava-radni-vek-za-jos-20-godina/vest",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Odlučena sudbina nuklearke Krško. Nuklearna elektrana Krško objavila je da planira da produži radni vek za još 20 godina, sa 60 na 80 godina.",
+        "zhSummary": "Odlučena sudbina nuklearke Krško. Nuklearna elektrana Krško objavila je da planira da produži radni vek za još 20 godina, sa 60 na 80 godina.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Odlučena sudbina nuklearke Krško. Nuklearna elektrana Krško objavila je da plani...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "B92 Economy",
+        "url": "https://www.b92.net/biz/srbija/vesti/295588/mihajlovic-prva-iskra-ima-rezervnu-opremu-sa-kojom-se-opet-moze-pokrenuti-proizvodnja/vest",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Proizvodnja &quot;Prve iskre&quot; mogla bi da bude pokrenuta na drugoj lokaciji. U bloku C fabrike \"Prva iskra\" u Bariču postoji oprema koja je držana u rezervi i koja bi mogla vrlo brzo da bude instalirana na drugoj lokaciji i da se ponovo pokrene proizvodnja.",
+        "zhSummary": "Proizvodnja &quot;Prve iskre&quot; mogla bi da bude pokrenuta na drugoj lokaciji. U bloku C fabrike \"Prva iskra\" u Bariču postoji oprema koja je držana u rezervi i koja bi mogla vrlo brzo da bude instalirana na drugoj lokaciji i da se ponovo pokrene proizvodnja.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Proizvodnja &quot;Prve iskre&quot; mogla bi da bude pokrenuta na drugoj lokaciji...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "B92 Economy",
         "url": "https://www.b92.net/biz/srbija/vesti/295541/srbija-ce-dobijati-gas-iz-rusije-po-najboljim-cenama/vest",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
@@ -306,93 +394,5 @@
         "sentiment": "Neutral",
         "category": "All",
         "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Ponuda od 34 milijarde evra ponovo odbijena: Američki i japanski giganti ne odus...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "B92 Economy",
-        "url": "https://www.b92.net/biz/svet/vesti/295545/rusija-ponovo-masovno-izvozi-dizel-ko-su-kupci/vest",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Rusija ponovo masovno izvozi dizel: Ko su kupci?. Ruski dizel ponovo osvaja tržišta: iako je Tramp ukinuo sankcije da bi oborio cene u SAD, tankeri zaobilaze Ameriku i idu u Tursku i Brazil.",
-        "zhSummary": "Rusija ponovo masovno izvozi dizel: Ko su kupci?. Ruski dizel ponovo osvaja tržišta: iako je Tramp ukinuo sankcije da bi oborio cene u SAD, tankeri zaobilaze Ameriku i idu u Tursku i Brazil.",
-        "sentiment": "Negative",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Rusija ponovo masovno izvozi dizel: Ko su kupci?. Ruski dizel ponovo osvaja trži...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
-    },
-    {
-        "source": "B92 Economy",
-        "url": "https://www.b92.net/biz/srbija/vesti/295539/odbor-za-poljoprivredu-trazi-odlaganje-strozih-pravila-za-aflatoksin-u-mleku/vest",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Odbor za poljoprivredu traži odlaganje strožih pravila za aflatoksin u mleku. Na sednici Odbor za poljoprivredu, šumarstvo i vodoprivredu u Skupštini Srbije razmatrana su pitanja kontrole kvaliteta mleka, nedostatka veterinarskih inspektora, finansiranja i mogućih zloupotreba.",
-        "zhSummary": "Odbor za poljoprivredu traži odlaganje strožih pravila za aflatoksin u mleku. Na sednici Odbor za poljoprivredu, šumarstvo i vodoprivredu u Skupštini Srbije razmatrana su pitanja kontrole kvaliteta mleka, nedostatka veterinarskih inspektora, finansiranja i mogućih zloupotreba.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Odbor za poljoprivredu traži odlaganje strožih pravila za aflatoksin u mleku. Na...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "B92 Economy",
-        "url": "https://www.b92.net/biz/svet/vesti/295375/gerhard-sreder-odustao-od-unosnog-posla-u-ruskoj-kompaniji/vest",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Gerhard Šreder odustao od unosnog posla u ruskoj kompaniji. Bivši nemački kancelar Gerhard Šreder zasad neće obavljati dužnost člana nadzornog odbora ruskog lanca supermarketa, saopštila je kompanija. Kao razlog se navode \"promenjeni pravni uslovi u Evropskoj uniji\".",
-        "zhSummary": "Gerhard Šreder odustao od unosnog posla u ruskoj kompaniji. Bivši nemački kancelar Gerhard Šreder zasad neće obavljati dužnost člana nadzornog odbora ruskog lanca supermarketa, saopštila je kompanija. Kao razlog se navode \"promenjeni pravni uslovi u Evropskoj uniji\".",
-        "sentiment": "Neutral",
-        "category": "Finance",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Gerhard Šreder odustao od unosnog posla u ruskoj kompaniji. Bivši nemački kancel...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "B92 Economy",
-        "url": "https://www.b92.net/biz/srbija/vesti/295520/odbor-za-finansije-formirao-radne-grupe-za-bankarski-sektor-i-za-telekom-srbija/vest",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Odbor za finansije formirao radne grupe za bankarski sektor i za Telekom Srbija. Skupštinski odbor za finansije, republički budžet i kontrolu trošenja javnih sredstava formirao je danas dve radne grupe - za praćenje bankarskog sektora i Telekoma Srbija.",
-        "zhSummary": "Odbor za finansije formirao radne grupe za bankarski sektor i za Telekom Srbija. Skupštinski odbor za finansije, republički budžet i kontrolu trošenja javnih sredstava formirao je danas dve radne grupe - za praćenje bankarskog sektora i Telekoma Srbija.",
-        "sentiment": "Neutral",
-        "category": "Finance",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Odbor za finansije formirao radne grupe za bankarski sektor i za Telekom Srbija....'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "B92 Economy",
-        "url": "https://www.b92.net/biz/svet/vesti/295503/propali-pregovori-eu-o-pravilima-made-in-europe-i-smanjenju-zagadjenja/vest",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Ništa od &quot;Made in Europe&quot;?. Pregovori članica Evropske unije o pravilima \"Made in Europe\" i ciljevima za smanjenje emisije ugljen-dioksida kod automobila propali su u ponedeljak, posle višemesečnih neslaganja.",
-        "zhSummary": "Ništa od &quot;Made in Europe&quot;?. Pregovori članica Evropske unije o pravilima \"Made in Europe\" i ciljevima za smanjenje emisije ugljen-dioksida kod automobila propali su u ponedeljak, posle višemesečnih neslaganja.",
-        "sentiment": "Neutral",
-        "category": "Energy",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Ništa od &quot;Made in Europe&quot;?. Pregovori članica Evropske unije o pravili...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "B92 Economy",
-        "url": "https://www.b92.net/biz/srbija/vesti/295467/eds-eps-obmanjuje-javnost-sredstva-koja-je-izdvojila-vlada-ne-idu-eds-u-i-ems-u/vest",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "EDS: &quot;EPS obmanjuje javnost, sredstva koja je izdvojila Vlada ne idu EDS-u i EMS-u&quot;. Elektrodistribucija Srbije tvrdi da šest milijardi dinara koje je Vlada izdvojila za pokriće troškova gubitaka na mreži zapravo ide EPS-u, dok dugovanja prema EDS-u i EMS-u od više milijardi dinara ostaju neizmirena.",
-        "zhSummary": "EDS: &quot;EPS obmanjuje javnost, sredstva koja je izdvojila Vlada ne idu EDS-u i EMS-u&quot;. Elektrodistribucija Srbije tvrdi da šest milijardi dinara koje je Vlada izdvojila za pokriće troškova gubitaka na mreži zapravo ide EPS-u, dok dugovanja prema EDS-u i EMS-u od više milijardi dinara ostaju neizmirena.",
-        "sentiment": "Neutral",
-        "category": "Energy",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'EDS: &quot;EPS obmanjuje javnost, sredstva koja je izdvojila Vlada ne idu EDS-u ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "B92 Economy",
-        "url": "https://www.b92.net/biz/srbija/vesti/295474/tabakovic-nbs-do-28-oktobra-nije-imala-informacije-o-problemima-u-alta-banci/vest",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Tabaković: NBS do 28. oktobra nije imala informacije o problemima u Alta banci. Jorgovanka Tabaković izjavila je da NBS do 28. oktobra nije imala informacije o problemima u Alta banci, dok se ta banka prvi put pojavila kao banka sa najvećim manjkom likvidnosti u izveštaju od 30. oktobra.",
-        "zhSummary": "Tabaković: NBS do 28. oktobra nije imala informacije o problemima u Alta banci. Jorgovanka Tabaković izjavila je da NBS do 28. oktobra nije imala informacije o problemima u Alta banci, dok se ta banka prvi put pojavila kao banka sa najvećim manjkom likvidnosti u izveštaju od 30. oktobra.",
-        "sentiment": "Neutral",
-        "category": "Finance",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Tabaković: NBS do 28. oktobra nije imala informacije o problemima u Alta banci. ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "B92 Economy",
-        "url": "https://www.b92.net/biz/srbija/vesti/295462/kopaonik-biznis-forum-2027-novi-model-ekonomskog-rasta-srbije/vest",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Produktivnost, inovacije i konkurentnost u fokusu 34. Kopaonik biznis foruma. Kako da Srbija posle perioda rasta vođen stranim i kapitalnim investicijama pređe na model zasnovan na produktivnosti, inovacijama i većoj konkurentnosti domaće privrede ključno je pitanje na koje će odgovore tražiti učesnici 34. Kopaonik biznis foruma.",
-        "zhSummary": "Produktivnost, inovacije i konkurentnost u fokusu 34. Kopaonik biznis foruma. Kako da Srbija posle perioda rasta vođen stranim i kapitalnim investicijama pređe na model zasnovan na produktivnosti, inovacijama i većoj konkurentnosti domaće privrede ključno je pitanje na koje će odgovore tražiti učesnici 34. Kopaonik biznis foruma.",
-        "sentiment": "Neutral",
-        "category": "Energy",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Produktivnost, inovacije i konkurentnost u fokusu 34. Kopaonik biznis foruma. Ka...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
     }
 ]
