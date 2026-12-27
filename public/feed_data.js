@@ -2,135 +2,135 @@
 const realNewsData = [
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/svet/toplotni-talas-u-brazilu-sao-paulo-sa-366-stepeni-zabelezio-najtopliji-bozic-rio-de/zbvmxt3",
+        "url": "https://www.blic.rs/vesti/politika/predsednicki-izbori-uzivo-otvorena-biralista-u-7-sati-na-listicu-tri-kandidata/c0ycej8",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Toplotni talas u Brazilu: Sao Paulo sa 36,6 stepeni zabeležio najtopliji Božić, Rio de Ženeiro pod najvišim stepenom upozorenja. Najnaseljeniji brazilski grad Sao Paulo zabeležio je najtopliji Božić u istoriji merenja, sa 36,6 stepeni Celzijusa, a temperature su bile veoma visoke i u ostalim delovima Brazila.",
-        "zhSummary": "Toplotni talas u Brazilu: Sao Paulo sa 36,6 stepeni zabeležio najtopliji Božić, Rio de Ženeiro pod najvišim stepenom upozorenja. Najnaseljeniji brazilski grad Sao Paulo zabeležio je najtopliji Božić u istoriji merenja, sa 36,6 stepeni Celzijusa, a temperature su bile veoma visoke i u ostalim delovima Brazila.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Toplotni talas u Brazilu: Sao Paulo sa 36,6 stepeni zabeležio najtopliji Božić, ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/zabava/tanja-savic-se-oglasila-nakon-raskida-sa-mukijem-preljubnik-lopov-alkoholicar/p0s0v6b",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "\"PRELJUBNIK, LOPOV, ALKOHOLIČAR\" Tanja Savić nakon raskida sa Mukijem napravila pometnju na mrežama: Svi misle da je nova objava upućena bivšem. Nakon raskida sa 11 godina mlađim Mukijem Bešićem, pevačica Tanja Savić odlučila je da se na Instagramu oglasi na nesvakidašnji i šaljiv način. Iako je iz Amerike ranije davala samo šture komentare, ovoga puta je podelila video kreiran uz pomoć veštačke inteligencije.",
-        "zhSummary": "\"PRELJUBNIK, LOPOV, ALKOHOLIČAR\" Tanja Savić nakon raskida sa Mukijem napravila pometnju na mrežama: Svi misle da je nova objava upućena bivšem. Nakon raskida sa 11 godina mlađim Mukijem Bešićem, pevačica Tanja Savić odlučila je da se na Instagramu oglasi na nesvakidašnji i šaljiv način. Iako je iz Amerike ranije davala samo šture komentare, ovoga puta je podelila video kreiran uz pomoć veštačke inteligencije.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> '\"PRELJUBNIK, LOPOV, ALKOHOLIČAR\" Tanja Savić nakon raskida sa Mukijem napravila ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/hronika/maskirani-razbojnici-upali-u-prodavnicu-u-rakovici-napali-radicu-i-ukrali-pazar/zep6vwz",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Maskirani razbojnici upali u prodavnicu i ukrali pazar! Drama u Rakovici: Na radnicu potegli oštricu. Dvojica maskiranih razbojnika otela su deo novca od pazara od prodavačice u Rakovici!",
-        "zhSummary": "Maskirani razbojnici upali u prodavnicu i ukrali pazar! Drama u Rakovici: Na radnicu potegli oštricu. Dvojica maskiranih razbojnika otela su deo novca od pazara od prodavačice u Rakovici!",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Maskirani razbojnici upali u prodavnicu i ukrali pazar! Drama u Rakovici: Na rad...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/svet/rusko-ministarstvo-odbrane-unistena-172-ukrajinska-drona-za-jedan-dan/1kwt3zj",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Rusko ministarstvo odbrane: Uništena 172 ukrajinska drona za jedan dan. Ruske snage uništile su od 8.00 časova u subotu 172 ukrajinska drona iznad ruskih regiona, saopštilo je Ministarstvo odbrane Rusije.",
-        "zhSummary": "Rusko ministarstvo odbrane: Uništena 172 ukrajinska drona za jedan dan. Ruske snage uništile su od 8.00 časova u subotu 172 ukrajinska drona iznad ruskih regiona, saopštilo je Ministarstvo odbrane Rusije.",
-        "sentiment": "Neutral",
-        "category": "Energy",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Rusko ministarstvo odbrane: Uništena 172 ukrajinska drona za jedan dan. Ruske sn...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/zabava/pevac-nadi-topcagic-u-emisiji-sasuo-u-lice-sta-misli-o-njoj-ona-je-nenormalna/vned1ef",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "\"Ona je nenormalna\" Pevač Nadi Topčagić u emisiji sasuo u lice šta misli o njoj: Evo šta mu je ona odgovorila. Neočekivani susret u emisiji „Magazin In“ izazvao je pravu buru smeha kada je reper i pevač Dragomir Despić Desingerica priznao da prvi put uživo vidi Nadu Topčagić i da je potpuno očaran njome. Kontroverzni muzičar nije štedeo komplimente na račun pevačice, uporedivši je sa Pamelom iz mlađih dana, dok je na šaljive opaske voditeljke Sanje Marinković usledio i pevačicin odgovor.",
-        "zhSummary": "\"Ona je nenormalna\" Pevač Nadi Topčagić u emisiji sasuo u lice šta misli o njoj: Evo šta mu je ona odgovorila. Neočekivani susret u emisiji „Magazin In“ izazvao je pravu buru smeha kada je reper i pevač Dragomir Despić Desingerica priznao da prvi put uživo vidi Nadu Topčagić i da je potpuno očaran njome. Kontroverzni muzičar nije štedeo komplimente na račun pevačice, uporedivši je sa Pamelom iz mlađih dana, dok je na šaljive opaske voditeljke Sanje Marinković usledio i pevačicin odgovor.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> '\"Ona je nenormalna\" Pevač Nadi Topčagić u emisiji sasuo u lice šta misli o njoj:...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/biznis/after-hour/vodic-za-putovanja-u-januaru/dnv2qzy",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Vodič za putovanja u januaru: Ovi evropski gradovi idealni su za praznični odmor bez gužve. Januar mnogima tradicionalno nije omiljen mesec za putovanja, pa možda nije prvi izbor za planiranje evropskog odmora. Ipak, nakon što se uklone božićni ukrasi i završe praznična slavlja, širom Evrope počinju brojni zanimljivi događaji. Od posmatranja polarne svetlosti u Norveškoj i opuštanja u toplim termalnim kupalištima Budimpešte do klasične muzike u Salzburgu i proslava u letonskom Liepāji, jednom od Evropskih prestonica kulture za 2027. godinu, početak nove godine nudi mnogo razloga za putovanje.",
-        "zhSummary": "Vodič za putovanja u januaru: Ovi evropski gradovi idealni su za praznični odmor bez gužve. Januar mnogima tradicionalno nije omiljen mesec za putovanja, pa možda nije prvi izbor za planiranje evropskog odmora. Ipak, nakon što se uklone božićni ukrasi i završe praznična slavlja, širom Evrope počinju brojni zanimljivi događaji. Od posmatranja polarne svetlosti u Norveškoj i opuštanja u toplim termalnim kupalištima Budimpešte do klasične muzike u Salzburgu i proslava u letonskom Liepāji, jednom od Evropskih prestonica kulture za 2027. godinu, početak nove godine nudi mnogo razloga za putovanje.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Vodič za putovanja u januaru: Ovi evropski gradovi idealni su za praznični odmor...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/drustvo/baric-upozorenje-za-celu-srbiju-koliko-opasnih-postrojenja-je-nadomak-naselja/ejczqg2",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Barič upozorenje za celu Srbiju: Koliko opasnih postrojenja je nadomak naselja. Industrijska katastrofa u Bariču otvorila je i pitanje kontrole opasnih materija nastalih usled eksplozija i rušenja, ali i zaštite stanovništva. Dok se čekaju rezultati analiza koje treba da pokažu koje su štetne materije dospele u vazduh, zemljište i vodu, nadležni preporučuju nošenje zaštitnih maski, naočara i odela. Institut za javno zdravlje Srbije \"Dr Milan Jovanović Batut“ posebno upozorava na moguće prisustvo azbesta u ruševinama.",
-        "zhSummary": "Barič upozorenje za celu Srbiju: Koliko opasnih postrojenja je nadomak naselja. Industrijska katastrofa u Bariču otvorila je i pitanje kontrole opasnih materija nastalih usled eksplozija i rušenja, ali i zaštite stanovništva. Dok se čekaju rezultati analiza koje treba da pokažu koje su štetne materije dospele u vazduh, zemljište i vodu, nadležni preporučuju nošenje zaštitnih maski, naočara i odela. Institut za javno zdravlje Srbije \"Dr Milan Jovanović Batut“ posebno upozorava na moguće prisustvo azbesta u ruševinama.",
-        "sentiment": "Neutral",
-        "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Barič upozorenje za celu Srbiju: Koliko opasnih postrojenja je nadomak naselja. ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
-    },
-    {
-        "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/drustvo/umro-pukovnik-u-penziji-bosko-dotlic/974gdwv",
-        "lang": "塞尔维亚语",
-        "targetLang": "sr",
-        "original": "Umro pukovnik Boško Dotlić: Ostao upamćen po ulozi u obaranju američkog borbenog aviona F-16 tokom NATO bombardovanja. Pukovnik u penziji Boško Dotlić preminuo je u subotu na Vojnomedicinskoj akademiji, posle duge bolesti, u 67. godini života. Vest o njegovoj smrti objavili su njegovi ratni drugovi i saborci.",
-        "zhSummary": "Umro pukovnik Boško Dotlić: Ostao upamćen po ulozi u obaranju američkog borbenog aviona F-16 tokom NATO bombardovanja. Pukovnik u penziji Boško Dotlić preminuo je u subotu na Vojnomedicinskoj akademiji, posle duge bolesti, u 67. godini života. Vest o njegovoj smrti objavili su njegovi ratni drugovi i saborci.",
+        "original": "Predsednički izbori u Srbiji: Otvorena birališta u 7 sati, tri kandidata u trci, pravo glasa ima više od 6,4 miliona ljudi (Video). U Srbiji se danas održavaju predsednički izbori, deveti po redu od 2000. godine. Biračka mesta otvorena su u 7 sati ujutro, a zatvaraju se u 20 časova, do kada je na snazi izborna tišina. Građani biraju između trojice kandidata, a pravo glasa ima ukupno 6.448.150 birača.",
+        "zhSummary": "Predsednički izbori u Srbiji: Otvorena birališta u 7 sati, tri kandidata u trci, pravo glasa ima više od 6,4 miliona ljudi (Video). U Srbiji se danas održavaju predsednički izbori, deveti po redu od 2000. godine. Biračka mesta otvorena su u 7 sati ujutro, a zatvaraju se u 20 časova, do kada je na snazi izborna tišina. Građani biraju između trojice kandidata, a pravo glasa ima ukupno 6.448.150 birača.",
         "sentiment": "Negative",
         "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Umro pukovnik Boško Dotlić: Ostao upamćen po ulozi u obaranju američkog borbenog...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Predsednički izbori u Srbiji: Otvorena birališta u 7 sati, tri kandidata u trci,...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
     },
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/biznis/after-hour/najduzi-most-na-svetu-spojio-5-gradova-u-kini/6g2n3zd",
+        "url": "https://www.blic.rs/vesti/beograd/nova-pravila-za-naplatnu-putarine-u-severnoj-makedoniji-placanje-po-kilometru-bez/f45rsrw",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Najduži most na svetu gradilo 10.000 radnika: Kako je Kina spojila 5 gradova mostom dužim od 160 km. Zamislite da od Sarajeva do Splita, kada bi između ova dva grada postojala direktna linija, ceo put prelazite preko jednog mosta. Upravo takav poduhvat ostvaren je u Kini, gde se nalazi najduži most na svetu, Danyang-Kunshan, čija dužina iznosi impresivnih 164,8 kilometara.",
-        "zhSummary": "Najduži most na svetu gradilo 10.000 radnika: Kako je Kina spojila 5 gradova mostom dužim od 160 km. Zamislite da od Sarajeva do Splita, kada bi između ova dva grada postojala direktna linija, ceo put prelazite preko jednog mosta. Upravo takav poduhvat ostvaren je u Kini, gde se nalazi najduži most na svetu, Danyang-Kunshan, čija dužina iznosi impresivnih 164,8 kilometara.",
+        "original": "VELIKA PROMENA ZA VOZAČE U KOMŠILUKU! Srbi ukoliko idete u OVU zemlju dobro obratite pažnju: Nova pravila za naplatnu putarine, evo kolika je cena po kilometru. Novi sistem naplate putarine, prema kojem će vozači plaćati prema pređenim kilometrima bez zaustavljanja na naplatnim rampama, imaće cenu od 2,5 denara (47 dinara) po kilometru, rekao je vicepremijer i ministar saobraćaja Aleksandar Nikoloski u intervjuu za \"360 stepeni\" .",
+        "zhSummary": "VELIKA PROMENA ZA VOZAČE U KOMŠILUKU! Srbi ukoliko idete u OVU zemlju dobro obratite pažnju: Nova pravila za naplatnu putarine, evo kolika je cena po kilometru. Novi sistem naplate putarine, prema kojem će vozači plaćati prema pređenim kilometrima bez zaustavljanja na naplatnim rampama, imaće cenu od 2,5 denara (47 dinara) po kilometru, rekao je vicepremijer i ministar saobraćaja Aleksandar Nikoloski u intervjuu za \"360 stepeni\" .",
+        "sentiment": "Negative",
+        "category": "Energy",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'VELIKA PROMENA ZA VOZAČE U KOMŠILUKU! Srbi ukoliko idete u OVU zemlju dobro obra...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/zabava/objavljena-cela-imovinska-karta-lidije-vukicevic-tri-plate-kuca-stan-i-audi/b8rsxj6",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "IMOVINSKA KARTA LIDIJE VUKIĆEVIĆ Evo šta sve glumica poseduje: Prima tri plate, vozi Audi Q5 i ima dve nekretnine. Glumica i narodna poslanica Lidija Vukićević 14. decembra prijavila je svoje prihode i imovinu koju poseduje.",
+        "zhSummary": "IMOVINSKA KARTA LIDIJE VUKIĆEVIĆ Evo šta sve glumica poseduje: Prima tri plate, vozi Audi Q5 i ima dve nekretnine. Glumica i narodna poslanica Lidija Vukićević 14. decembra prijavila je svoje prihode i imovinu koju poseduje.",
         "sentiment": "Neutral",
         "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Najduži most na svetu gradilo 10.000 radnika: Kako je Kina spojila 5 gradova mos...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'IMOVINSKA KARTA LIDIJE VUKIĆEVIĆ Evo šta sve glumica poseduje: Prima tri plate, ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
     },
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/vesti/svet/muskarac-ubio-zenu-i-troje-dece-na-floridi/g80y8zk",
+        "url": "https://www.blic.rs/vesti/beograd/novi-rezim-saobracaja-u-baricu-od-danas-na-snazi-nove-izmene-i-pravila/nqkk097",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Ubijena majka i troje dece! Otac pozvao policiju i priznao ubistvo: Užas na Floridi (FOTO). Troje dece i žena ubijeni su danas u napadu nožem u stanu u gradu Sent Petersburg u američkoj saveznoj državi Florida, a počinilac je, kako se veruje, član porodice, saopštio je pomocnik šefa policije u tom gradu Majk Kovačev.",
-        "zhSummary": "Ubijena majka i troje dece! Otac pozvao policiju i priznao ubistvo: Užas na Floridi (FOTO). Troje dece i žena ubijeni su danas u napadu nožem u stanu u gradu Sent Petersburg u američkoj saveznoj državi Florida, a počinilac je, kako se veruje, član porodice, saopštio je pomocnik šefa policije u tom gradu Majk Kovačev.",
+        "original": "Velike promene u saobraćaju u Bariču od danas! Tri alternativna pravca, policijski punkt i zabrana skretanja na jednom mestu. Primena izmenjenog režima saobraćaja na području Bariča, koji će važiti svakog dana u periodu od 7 do 19 časova, počinje od danas, objavila je opština Obrenovac. Režim je pripremio Sekretarijat za saobraćaj Grada Beograda, u saradnji sa Javnim preduzećem za izgradnju Obrenovca i Sekretarijatom za javni prevoz, sa ciljem da se omogući što bezbednije i efikasnije odvijanje saobraćaja tokom trajanja vanredne situacije.",
+        "zhSummary": "Velike promene u saobraćaju u Bariču od danas! Tri alternativna pravca, policijski punkt i zabrana skretanja na jednom mestu. Primena izmenjenog režima saobraćaja na području Bariča, koji će važiti svakog dana u periodu od 7 do 19 časova, počinje od danas, objavila je opština Obrenovac. Režim je pripremio Sekretarijat za saobraćaj Grada Beograda, u saradnji sa Javnim preduzećem za izgradnju Obrenovca i Sekretarijatom za javni prevoz, sa ciljem da se omogući što bezbednije i efikasnije odvijanje saobraćaja tokom trajanja vanredne situacije.",
         "sentiment": "Neutral",
         "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Ubijena majka i troje dece! Otac pozvao policiju i priznao ubistvo: Užas na Flor...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Velike promene u saobraćaju u Bariču od danas! Tri alternativna pravca, policijs...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
     },
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/biznis/vesti/5-finansijskih-kriza-koje-su-promenile-svet-i-pravila-trzista/kjyc81k",
+        "url": "https://www.blic.rs/vesti/beograd/automobil-se-prevrnuo-kod-sajma-hitna-pomoc-zatekla-prazan-auto/7ytlsc4",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Pet finansijskih kriza koje su promenile svet: Kako su padale \"sigurne\" investicije. Od sloma Volstrita 1929. godine do borbe za opstanak evra, najveće finansijske krize nisu samo rušile banke i kompanije. Iza sebe su ostavljale nova pravila, institucije i potpuno drugačiji odnos države prema tržištu.",
-        "zhSummary": "Pet finansijskih kriza koje su promenile svet: Kako su padale \"sigurne\" investicije. Od sloma Volstrita 1929. godine do borbe za opstanak evra, najveće finansijske krize nisu samo rušile banke i kompanije. Iza sebe su ostavljale nova pravila, institucije i potpuno drugačiji odnos države prema tržištu.",
+        "original": "Drama na ulicama Beograda tokom noći! Automobil se prevrnuo kod Sajma, Hitna pomoć zatekla neočekivan prizor. Tri osobe su lakše povređene u tri odvojene saobraćajne nezgode koje su se tokom noći dogodile u Beogradu, rečeno je jutros Tanjugu iz Hitne pomoći.",
+        "zhSummary": "Drama na ulicama Beograda tokom noći! Automobil se prevrnuo kod Sajma, Hitna pomoć zatekla neočekivan prizor. Tri osobe su lakše povređene u tri odvojene saobraćajne nezgode koje su se tokom noći dogodile u Beogradu, rečeno je jutros Tanjugu iz Hitne pomoći.",
         "sentiment": "Neutral",
         "category": "Energy",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Pet finansijskih kriza koje su promenile svet: Kako su padale \"sigurne\" investic...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Drama na ulicama Beograda tokom noći! Automobil se prevrnuo kod Sajma, Hitna pom...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
     },
     {
         "source": "Blic Biznis",
-        "url": "https://www.blic.rs/zabava/ovo-je-penthaus-tamare-i-petra-bencine-sa-ogromne-terase-pogled-puca-na-grad/g7txezv",
+        "url": "https://www.blic.rs/slobodno-vreme/zaboravila-torbu-sa-zlatom-i-ogromnom-sumom-novca-na-aerodromu/kmeyv65",
         "lang": "塞尔维亚语",
         "targetLang": "sr",
-        "original": "Ovo je penthaus Petra Benčine i Tamare Dragičević na Vračaru: Sa ogromne terase pogled puca na grad, a unutra je sve moderno, ovde žive sa troje dece. Na prestižnoj lokaciji na Vračaru nalazi se luksuzni penthaus u kojem žive poznati glumci Tamara Dragičević i Petar Benčina. U ovaj prostrani stan poznati par se nedavno uselio zajedno sa svoje troje dece.",
-        "zhSummary": "Ovo je penthaus Petra Benčine i Tamare Dragičević na Vračaru: Sa ogromne terase pogled puca na grad, a unutra je sve moderno, ovde žive sa troje dece. Na prestižnoj lokaciji na Vračaru nalazi se luksuzni penthaus u kojem žive poznati glumci Tamara Dragičević i Petar Benčina. U ovaj prostrani stan poznati par se nedavno uselio zajedno sa svoje troje dece.",
+        "original": "Zaboravila torbu sa zlatom i ogromnom sumom novca na aerodromu: Primetila je da joj nedostaje tek pred poletanje, a ovako su uspeli da joj vrate sve. Putnici koja je iz vijetnamskog Ho Ši Mina putovala u Singapur vraćena je ručna torba sa novcem i zlatom ukupne vrednosti gotovo 190.600 dolara, koju je zaboravila na aerodromu Tan Son Nat uoči poletanja aviona.",
+        "zhSummary": "Zaboravila torbu sa zlatom i ogromnom sumom novca na aerodromu: Primetila je da joj nedostaje tek pred poletanje, a ovako su uspeli da joj vrate sve. Putnici koja je iz vijetnamskog Ho Ši Mina putovala u Singapur vraćena je ručna torba sa novcem i zlatom ukupne vrednosti gotovo 190.600 dolara, koju je zaboravila na aerodromu Tan Son Nat uoči poletanja aviona.",
         "sentiment": "Neutral",
         "category": "All",
-        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Ovo je penthaus Petra Benčine i Tamare Dragičević na Vračaru: Sa ogromne terase ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Zaboravila torbu sa zlatom i ogromnom sumom novca na aerodromu: Primetila je da ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/zabava/poznati-par-kupio-luks-kucu-na-avali-pokazali-jelku-kao-iz-holivudskih-filmova/vp75vhh",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Poznati par kupio luks kuću na Avali, sad pokazali jelku do plafona kao iz holivudskih filmova i kamin sa vatrom: \"Ima 3 metra, preko 15 sati sam je kitila\". Prava zimska bajka i praznična čarolija zavladale su u novom domu nekadašnjeg fudbalera Nikole Lazetića i njegove supruge Sonje na Avali. Poznati par je ovog decembra još jednom pokazao da je pravi majstor prazničnog duha, a centralno mesto u njihovoj dnevnoj sobi zauzela je raskošna, bogato okićena jelka visoka čak tri metra.",
+        "zhSummary": "Poznati par kupio luks kuću na Avali, sad pokazali jelku do plafona kao iz holivudskih filmova i kamin sa vatrom: \"Ima 3 metra, preko 15 sati sam je kitila\". Prava zimska bajka i praznična čarolija zavladale su u novom domu nekadašnjeg fudbalera Nikole Lazetića i njegove supruge Sonje na Avali. Poznati par je ovog decembra još jednom pokazao da je pravi majstor prazničnog duha, a centralno mesto u njihovoj dnevnoj sobi zauzela je raskošna, bogato okićena jelka visoka čak tri metra.",
+        "sentiment": "Negative",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Poznati par kupio luks kuću na Avali, sad pokazali jelku do plafona kao iz holiv...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/vesti/hronika/mihailo-bi-napunio-14-godina-da-ga-otac-nije-ubio-potresne-reci-tetke-kidaju-dusu/59b9cnv",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "\"Umesto svećica na torti, ja palim sveću\" Maleni Mihailo bi napunio 14 godina da ga otac zverski, golim rukama nije ubio i bacio majci pred noge! Reči tetke kidaju dušu (VIDEO). Prošlo je devet dugih, mračnih godina otkako je ispred Centra za socijalni rad u Rakovici nasilno ugašen život Maje Đorđević i njenog četvorogodišnjeg sina Mihaila. Umesto da juče duva svećice na rođendanskoj torti i zakorači u tinejdžerske dane kao četrnaestogodišnjak, maleni Mihailo živi samo u sećanjima i suzama svoje porodice. Njegova tetka Branislava Katanić, rođena sestra ubijene Maje, juče je uputila reči koje bole i svedoče o bolu koji ne jenjava.",
+        "zhSummary": "\"Umesto svećica na torti, ja palim sveću\" Maleni Mihailo bi napunio 14 godina da ga otac zverski, golim rukama nije ubio i bacio majci pred noge! Reči tetke kidaju dušu (VIDEO). Prošlo je devet dugih, mračnih godina otkako je ispred Centra za socijalni rad u Rakovici nasilno ugašen život Maje Đorđević i njenog četvorogodišnjeg sina Mihaila. Umesto da juče duva svećice na rođendanskoj torti i zakorači u tinejdžerske dane kao četrnaestogodišnjak, maleni Mihailo živi samo u sećanjima i suzama svoje porodice. Njegova tetka Branislava Katanić, rođena sestra ubijene Maje, juče je uputila reči koje bole i svedoče o bolu koji ne jenjava.",
+        "sentiment": "Neutral",
+        "category": "Tech",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> '\"Umesto svećica na torti, ja palim sveću\" Maleni Mihailo bi napunio 14 godina da...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/zabava/cuvena-tajci-ovako-danas-izgleda-za-katolicki-bozic-umesila-vanilice-i-kiflice/7cmp2cc",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "ČUVENA TAJČI (55) I DANAS IZGLEDA KAO DEVOJČICA! Slavi katolički Božić: Umesila vanilice, kiflice i orahnjaču, a evo čime se bavi i kako živi. Čuvena pevačica Tatjana Kameron Tajči, koja danas ima 55 godina i za koju mnogi kažu da i dalje izgleda kao devojčica, podelila je sa pratiocima na Instagramu kako u svom domu proslavlja katolički Božić. Ona je pokazala besprekorno dekorisanu prazničnu trpezu sa tanjirima na kojima su motivi jelke, crvenim mašnama na salvetama, svećama i bogatim zimzelenim aranžmanom.",
+        "zhSummary": "ČUVENA TAJČI (55) I DANAS IZGLEDA KAO DEVOJČICA! Slavi katolički Božić: Umesila vanilice, kiflice i orahnjaču, a evo čime se bavi i kako živi. Čuvena pevačica Tatjana Kameron Tajči, koja danas ima 55 godina i za koju mnogi kažu da i dalje izgleda kao devojčica, podelila je sa pratiocima na Instagramu kako u svom domu proslavlja katolički Božić. Ona je pokazala besprekorno dekorisanu prazničnu trpezu sa tanjirima na kojima su motivi jelke, crvenim mašnama na salvetama, svećama i bogatim zimzelenim aranžmanom.",
+        "sentiment": "Neutral",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'ČUVENA TAJČI (55) I DANAS IZGLEDA KAO DEVOJČICA! Slavi katolički Božić: Umesila ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/vesti/drustvo/praznicne-guzve-na-putevima-i-granicama-evo-koje-vreme-je-kriticno-i-ih-kako-izbeci/phd6p0w",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "EVO KADA TAČNO KREĆE EGZODUS SRBA Svi kreću skoro u isto vreme, gužve u svim pravcima, a ovo su najkritičnije satnice. Predstojeći novogodišnji i božićni praznici doneće velike gužve na putevima širom Srbije, posebno na prilazima planinskim centrima, banjama i najopterećenijim graničnim prelazima. Iz Auto-moto saveza Srbije (AMSS) za \"Blic\" upozoravaju na periode kada se očekuje najveći priliv vozila i savetuju vozače koje alternativne pravce mogu da koriste kako bi izbegli čekanja.",
+        "zhSummary": "EVO KADA TAČNO KREĆE EGZODUS SRBA Svi kreću skoro u isto vreme, gužve u svim pravcima, a ovo su najkritičnije satnice. Predstojeći novogodišnji i božićni praznici doneće velike gužve na putevima širom Srbije, posebno na prilazima planinskim centrima, banjama i najopterećenijim graničnim prelazima. Iz Auto-moto saveza Srbije (AMSS) za \"Blic\" upozoravaju na periode kada se očekuje najveći priliv vozila i savetuju vozače koje alternativne pravce mogu da koriste kako bi izbegli čekanja.",
+        "sentiment": "Neutral",
+        "category": "Energy",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'EVO KADA TAČNO KREĆE EGZODUS SRBA Svi kreću skoro u isto vreme, gužve u svim pra...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Neutral 定点特征。\n3. [跨维量化结论] 正负向情绪对冲削减，且主词干极向模糊，预计走势不被其单一事件裹挟干扰，维持【横盘/中性 (Neutral)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/vremenska-prognoza/vremenska-prognoza-do-nove-godine-dan-po-dan/ljh8fle",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Detaljna vremenska prognoza do Nove godine i za dane praznika, DAN PO DAN: Koji dani su najbolji za završavanje nečega po gradu, a koji za predah. Republički hidrometeorološki zavod (RHMZ) najavio je za nedelju, 27. decembar, jutarnji mraz, gustu maglu i pretežno oblačno vreme, dok se u nastavku sedmice očekuje kratkotrajno razvedravanje i osetniji porast temperature, a pred sam doček Nove godine i novo naoblačenje sa kišom.",
+        "zhSummary": "Detaljna vremenska prognoza do Nove godine i za dane praznika, DAN PO DAN: Koji dani su najbolji za završavanje nečega po gradu, a koji za predah. Republički hidrometeorološki zavod (RHMZ) najavio je za nedelju, 27. decembar, jutarnji mraz, gustu maglu i pretežno oblačno vreme, dok se u nastavku sedmice očekuje kratkotrajno razvedravanje i osetniji porast temperature, a pred sam doček Nove godine i novo naoblačenje sa kišom.",
+        "sentiment": "Negative",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Detaljna vremenska prognoza do Nove godine i za dane praznika, DAN PO DAN: Koji ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
+    },
+    {
+        "source": "Blic Biznis",
+        "url": "https://www.blic.rs/vesti/svet/veliki-grad-u-ukrajini-se-pretvorio-u-pravi-pakao-rusi-zele-da-ga-sravne-sa-zemljom/qy06lgx",
+        "lang": "塞尔维亚语",
+        "targetLang": "sr",
+        "original": "Ovaj veliki grad u Ukrajini se pretvorio u pravi pakao - Rusi žele da ga SRAVNE SA ZEMLJOM: Gađaju ga svime što imaju, bombe razorne moći seju užas, u jednom danu čak 800 udara. Zaporožje, sedmi grad po veličini u Ukrajini koji je pre rata brojao oko 700.000 stanovnika, svakodnevno zasipaju ruske bombe i dronovi na mlazni pogon. Skoro 300 kliznih bombi bačeno je ovaj grad sredinom decembra, a nedavno je za samo 24 sata zabeleženo čak 800 udara, navode ukrajinski odbrambeni zvaničnici. Kako se linija fronta poslednjih meseci približila, tako su se pojačali neselektivni napadi, a Zaporožje se, tvrde stanovnici, pretvorilo u pravi pakao.",
+        "zhSummary": "Ovaj veliki grad u Ukrajini se pretvorio u pravi pakao - Rusi žele da ga SRAVNE SA ZEMLJOM: Gađaju ga svime što imaju, bombe razorne moći seju užas, u jednom danu čak 800 udara. Zaporožje, sedmi grad po veličini u Ukrajini koji je pre rata brojao oko 700.000 stanovnika, svakodnevno zasipaju ruske bombe i dronovi na mlazni pogon. Skoro 300 kliznih bombi bačeno je ovaj grad sredinom decembra, a nedavno je za samo 24 sata zabeleženo čak 800 udara, navode ukrajinski odbrambeni zvaničnici. Kako se linija fronta poslednjih meseci približila, tako su se pojačali neselektivni napadi, a Zaporožje se, tvrde stanovnici, pretvorilo u pravi pakao.",
+        "sentiment": "Negative",
+        "category": "All",
+        "reasoning": "【VADER 离线统计算法引擎溯源 / 免除 LLM 外部调用】\n1. [赛道拦截提取词袋] 翻译提取英文原态语料 -> 'Ovaj veliki grad u Ukrajini se pretvorio u pravi pakao - Rusi žele da ga SRAVNE ...'\n2. [情绪定点测写] 模型计算其波动极值 Compound 判定该事件带有着显著的 Negative 定点特征。\n3. [跨维量化结论] 探测到悲观情绪高频集聚预演体，严重构成了实体企业打击面映射，做空降级为【利空 (Negative)】。"
     },
     {
         "source": "Blic Tech",
